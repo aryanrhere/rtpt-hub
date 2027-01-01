@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RTPT Free Hub — Free Software, Games and Tools</title>
+  <meta name="description" content="A list of free software, free games, free tools and free cloud gaming. Curated by Aryan Rathod (rtpt)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="logo-row">
+        <a class="logo" href="#">RTPT<span class="logo-box">FREE</span>HUB</a>
+        <p class="header-note">100% FREE STUFF</p>
+      </div>
+      <h1 class="hero-title" id="hero-title">Free software, games and tools. All in one place.</h1>
+      <p class="hero-text" id="hero-text">Pick a menu below. Every link is free to use.</p>
+      <div class="search-row">
+        <label class="sr-only" for="search">Search links</label>
+        <input id="search" class="search-input" type="search" placeholder="Search links... (e.g. video, game, pdf)" autocomplete="off" />
+        <button id="search-clear" class="search-clear" type="button" hidden>Clear</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="menu" aria-label="Sections">
+    <div class="wrap menu-wrap" id="menu"></div>
+  </nav>
+
+  <main class="wrap" id="main">
+    <p class="empty-msg" id="empty-msg" hidden>No links found. Try another word.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-wrap">
+      <p class="credit">
+        Made by <strong>Aryan Rathod (rtpt)</strong>
+      </p>
+      <p class="credit">
+        Gmail: <a href="mailto:rtpt615@gmail.com">rtpt615@gmail.com</a>
+      </p>
+      <p class="credit small">Free for everyone. Links go to their owners.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
