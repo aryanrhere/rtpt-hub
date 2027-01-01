@@ -37,8 +37,11 @@ const SITE = {
       emoji: "🎮",
       color: "pink",
       links: [
-        { name: "Epic Games Free Games", url: "https://store.epicgames.com/en-US/free-games", note: "New free games every week. Keep them forever.", tag: "Free" },
-        { name: "Steam Free to Play", url: "https://store.steampowered.com/genre/Free%20to%20Play/", note: "Big list of free games on Steam.", tag: "Free" },
+        { name: "Anker Games", url: "https://ankergames.net/", note: "Free original games with no privacy fear.", tag: "Free" },
+        { name: "Steam Games", url: "https://steamrip.com/", note: "All Steam games free here.", tag: "Free" },
+        { name: "Fitgirl Repack", url: "https://fitgirl-repacks.site/popular-repacks-of-the-year/", note: "Most old & trusted website to download free games.", tag: "Free" },
+        { name: "Game Drive", url: "https://gamedrive.org/", note: "All new games are here.", tag: "Free" },
+        { name: "Game 4 PC", url: "https://games4pc.net/", note: "Explore here not latest but new games are availabel for free.", tag: "Free" }, 
         { name: "itch.io Free Games", url: "https://itch.io/games/free", note: "Indie games from small creators. Many are free.", tag: "Free" },
         { name: "GOG Free Games", url: "https://www.gog.com/en/games?priceRange=0,0", note: "Free full games with no DRM.", tag: "Free" },
         { name: "0 A.D.", url: "https://play0ad.com/", note: "Free open source real-time strategy game.", tag: "Open Source" },
